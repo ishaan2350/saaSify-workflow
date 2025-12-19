@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | SaaSify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="navbar__brand">
+                <span class="text-gradient">SaaSify</span>
+            </a>
+
+            <!-- Buttons (Visible) -->
+            <div class="navbar__actions flex items-center gap-4">
+                <a href="auth.html" class="navbar__link">Sign In</a>
+                <a href="auth.html" class="btn btn-primary">Get Started</a>
+            </div>
+
+            <!-- Hamburger Button (Fixed) -->
+            <button class="hamburger" aria-label="Toggle menu"
+                onclick="document.querySelector('.mega-menu').classList.toggle('active'); this.classList.toggle('active');">
+                <div class="hamburger-box">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MEGA MOBILE MENU OVERLAY -->
+    <div class="mega-menu">
+        <div class="container">
+            <!-- Main Nav -->
+            <nav class="menu-nav">
+                <a href="index.html" class="menu-link">
+                    Home <span class="badge-mini">New</span>
+                    <span class="subtitle">Return to dashboard</span>
+                </a>
+                <a href="features.html" class="menu-link">
+                    Features
+                    <span class="subtitle">Explore capabilities</span>
+                </a>
+                <a href="pricing.html" class="menu-link">
+                    Pricing
+                    <span class="subtitle">Plans for every team</span>
+                </a>
+                <a href="about.html" class="menu-link">
+                    Company
+                    <span class="subtitle">Our story & mission</span>
+                </a>
+                <a href="contact.html" class="menu-link">
+                    Contact
+                    <span class="subtitle">Get in touch</span>
+                </a>
+            </nav>
+
+            <!-- Rich Features Grid -->
+            <div style="margin-bottom: 48px; margin-top: 48px;">
+                <h4 class="text-light" style="font-size: 0.9rem; text-transform: uppercase; margin-bottom: 24px;">
+                    Products</h4>
+                <div class="grid" style="gap: 16px;">
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">📊</div>
+                        <div>
+                            <div style="font-weight: 700;">Analytics</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Track real-time data</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🛡️</div>
+                        <div>
+                            <div style="font-weight: 700;">Security</div>
+                            <div class="text-light" style="font-size: 0.85rem;">SOC2 Compliant</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🤖</div>
+                        <div>
+                            <div style="font-weight: 700;">Automation</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Workflows & AI</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer / Auth in Menu -->
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="auth.html" class="btn btn-primary" style="width: 100%;">Get Started Free</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="section-lg text-center">
+        <div class="container fade-in-up">
+            <h1 class="text-gradient">We're on a mission</h1>
+            <p class="text-light" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 48px auto;">
+                Building the future of marketing automation from San Francisco.
+            </p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container grid-2 items-center fade-in-up">
+            <div>
+                <h2>Simplicity is the ultimate sophistication.</h2>
+                <p class="text-light" style="font-size: 1.1rem; margin-top: 24px;">
+                    We believe that powerful software doesn't have to be complicated. Our team of engineers, designers,
+                    and marketers work tirelessly to remove friction from your day.
+                </p>
+                <div style="display: flex; gap: 32px; margin-top: 32px;">
+                    <div>
+                        <div style="font-size: 2rem; font-weight: 700; color: white;">2020</div>
+                        <div class="text-light">Founded</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2rem; font-weight: 700; color: white;">$50M</div>
+                        <div class="text-light">Raised</div>
+                    </div>
+                    <div>
+                        <div style="font-size: 2rem; font-weight: 700; color: white;">40+</div>
+                        <div class="text-light">Team Members</div>
+                    </div>
+                </div>
+            </div>
+            <div
+                style="height: 400px; background: linear-gradient(135deg, rgba(56,189,248,0.1), rgba(168,85,247,0.1)); border-radius: 20px; border: 1px solid rgba(255,255,255,0.1);">
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 48px;">Leadership</h2>
+            <div class="grid-3 fade-in-up">
+                <!-- Person 1 -->
+                <div class="card text-center">
+                    <div
+                        style="width: 100px; height: 100px; background: rgba(255,255,255,0.1); border-radius: 50%; margin: 0 auto 16px;">
+                    </div>
+                    <h3>Jane Doe</h3>
+                    <p class="text-light">CEO & Co-Founder</p>
+                </div>
+                <!-- Person 2 -->
+                <div class="card text-center">
+                    <div
+                        style="width: 100px; height: 100px; background: rgba(255,255,255,0.1); border-radius: 50%; margin: 0 auto 16px;">
+                    </div>
+                    <h3>John Smith</h3>
+                    <p class="text-light">CTO</p>
+                </div>
+                <!-- Person 3 -->
+                <div class="card text-center">
+                    <div
+                        style="width: 100px; height: 100px; background: rgba(255,255,255,0.1); border-radius: 50%; margin: 0 auto 16px;">
+                    </div>
+                    <h3>Sarah Lee</h3>
+                    <p class="text-light">VP Product</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

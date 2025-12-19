@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features | SaaSify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="navbar__brand">
+                <span class="text-gradient">SaaSify</span>
+            </a>
+
+            <!-- Buttons (Visible) -->
+            <div class="navbar__actions flex items-center gap-4">
+                <a href="auth.html" class="navbar__link">Sign In</a>
+                <a href="auth.html" class="btn btn-primary">Get Started</a>
+            </div>
+
+            <!-- Hamburger Button (Fixed) -->
+            <button class="hamburger" aria-label="Toggle menu"
+                onclick="document.querySelector('.mega-menu').classList.toggle('active'); this.classList.toggle('active');">
+                <div class="hamburger-box">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MEGA MOBILE MENU OVERLAY -->
+    <div class="mega-menu">
+        <div class="container">
+            <!-- Main Nav -->
+            <nav class="menu-nav">
+                <a href="index.html" class="menu-link">
+                    Home <span class="badge-mini">New</span>
+                    <span class="subtitle">Return to dashboard</span>
+                </a>
+                <a href="features.html" class="menu-link">
+                    Features
+                    <span class="subtitle">Explore capabilities</span>
+                </a>
+                <a href="pricing.html" class="menu-link">
+                    Pricing
+                    <span class="subtitle">Plans for every team</span>
+                </a>
+                <a href="about.html" class="menu-link">
+                    Company
+                    <span class="subtitle">Our story & mission</span>
+                </a>
+                <a href="contact.html" class="menu-link">
+                    Contact
+                    <span class="subtitle">Get in touch</span>
+                </a>
+            </nav>
+
+            <!-- Rich Features Grid -->
+            <div style="margin-bottom: 48px; margin-top: 48px;">
+                <h4 class="text-light" style="font-size: 0.9rem; text-transform: uppercase; margin-bottom: 24px;">
+                    Products</h4>
+                <div class="grid" style="gap: 16px;">
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">📊</div>
+                        <div>
+                            <div style="font-weight: 700;">Analytics</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Track real-time data</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🛡️</div>
+                        <div>
+                            <div style="font-weight: 700;">Security</div>
+                            <div class="text-light" style="font-size: 0.85rem;">SOC2 Compliant</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🤖</div>
+                        <div>
+                            <div style="font-weight: 700;">Automation</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Workflows & AI</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer / Auth in Menu -->
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="auth.html" class="btn btn-primary" style="width: 100%;">Get Started Free</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="section-lg text-center" style="position: relative; overflow: hidden;">
+        <!-- Background Gradient -->
+        <div
+            style="position: absolute; bottom: 0; left: 0; right: 0; height: 500px; background: radial-gradient(ellipse at bottom, rgba(56, 189, 248, 0.1), transparent 70%); pointer-events: none;">
+        </div>
+
+        <div class="container fade-in-up">
+            <h1 class="text-gradient">A unified operating system</h1>
+            <p class="text-light" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 48px auto;">
+                Designed for speed, built for scale. Every tool you need in one place.
+            </p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container grid-bento fade-in-up">
+            <!-- Feature 1: Analytics (Large) -->
+            <div class="card col-span-2" style="display: flex; align-items: center; gap: 48px; min-height: 400px;">
+                <div style="flex: 1;">
+                    <div style="color: var(--color-primary); font-size: 1.2rem; font-weight: 700; margin-bottom: 16px;">
+                        ANALYTICS 2.0</div>
+                    <h2>Know your numbers</h2>
+                    <p class="text-light">
+                        Track every interaction across your entire funnel. Our new attribution models give you credit
+                        where it's due.
+                    </p>
+                    <ul class="text-light" style="display: flex; flex-direction: column; gap: 12px; margin-top: 24px;">
+                        <li>✓ Cross-domain tracking</li>
+                        <li>✓ Real-time dashboards</li>
+                        <li>✓ Custom CSV exports</li>
+                    </ul>
+                </div>
+                <div
+                    style="flex: 1; height: 300px; background: rgba(56,189,248,0.05); border-radius: 12px; border: 1px solid rgba(56,189,248,0.1); position: relative; overflow: hidden;">
+                    <!-- Abstract Chart CSS -->
+                    <div
+                        style="position: absolute; bottom: 20px; left: 20px; width: 40px; height: 40%; background: var(--color-primary); opacity: 0.5; border-radius: 4px;">
+                    </div>
+                    <div
+                        style="position: absolute; bottom: 20px; left: 70px; width: 40px; height: 60%; background: var(--color-primary); opacity: 0.7; border-radius: 4px;">
+                    </div>
+                    <div
+                        style="position: absolute; bottom: 20px; left: 120px; width: 40px; height: 80%; background: var(--color-primary); opacity: 0.9; border-radius: 4px;">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Feature 2: Security (Tall) -->
+            <div class="card" style="grid-row: span 2;">
+                <div style="margin-bottom: 24px;">
+                    <span style="font-size: 3rem;">🔒</span>
+                </div>
+                <h3>Enterprise Grade</h3>
+                <p class="text-light">Security isn't an afterthought. It's our foundation.</p>
+
+                <div style="margin-top: 32px; padding: 24px; background: rgba(0,0,0,0.2); border-radius: 12px;">
+                    <div style="font-weight: 700; margin-bottom: 8px; color: var(--color-success);">SOC2 Type II</div>
+                    <div class="text-light" style="font-size: 0.9rem;">Certified annually by independent auditors.</div>
+                </div>
+
+                <div style="margin-top: 16px; padding: 24px; background: rgba(0,0,0,0.2); border-radius: 12px;">
+                    <div style="font-weight: 700; margin-bottom: 8px; color: white;">GDPR Ready</div>
+                    <div class="text-light" style="font-size: 0.9rem;">Full compliance tools for data privacy.</div>
+                </div>
+            </div>
+
+            <!-- Feature 3: Automation -->
+            <div class="card">
+                <h3>Automation</h3>
+                <p class="text-light">Build complex workflows in minutes with our visual editor.</p>
+            </div>
+
+            <!-- Feature 4: Integrations -->
+            <div class="card">
+                <h3>500+ Integrations</h3>
+                <p class="text-light">Connect to Salesforce, Slack, Hubspot, and more.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section text-center">
+        <div class="container fade-in-up">
+            <h2 class="text-gradient">Ready to build?</h2>
+            <div class="flex justify-center gap-4" style="margin-top: 32px;">
+                <a href="#" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

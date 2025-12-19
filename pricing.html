@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing | SaaSify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="navbar__brand">
+                <span class="text-gradient">SaaSify</span>
+            </a>
+
+            <!-- Buttons (Visible) -->
+            <div class="navbar__actions flex items-center gap-4">
+                <a href="auth.html" class="navbar__link">Sign In</a>
+                <a href="auth.html" class="btn btn-primary">Get Started</a>
+            </div>
+
+            <!-- Hamburger Button (Fixed) -->
+            <button class="hamburger" aria-label="Toggle menu"
+                onclick="document.querySelector('.mega-menu').classList.toggle('active'); this.classList.toggle('active');">
+                <div class="hamburger-box">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MEGA MOBILE MENU OVERLAY -->
+    <div class="mega-menu">
+        <div class="container">
+            <!-- Main Nav -->
+            <nav class="menu-nav">
+                <a href="index.html" class="menu-link">
+                    Home <span class="badge-mini">New</span>
+                    <span class="subtitle">Return to dashboard</span>
+                </a>
+                <a href="features.html" class="menu-link">
+                    Features
+                    <span class="subtitle">Explore capabilities</span>
+                </a>
+                <a href="pricing.html" class="menu-link">
+                    Pricing
+                    <span class="subtitle">Plans for every team</span>
+                </a>
+                <a href="about.html" class="menu-link">
+                    Company
+                    <span class="subtitle">Our story & mission</span>
+                </a>
+                <a href="contact.html" class="menu-link">
+                    Contact
+                    <span class="subtitle">Get in touch</span>
+                </a>
+            </nav>
+
+            <!-- Rich Features Grid -->
+            <div style="margin-bottom: 48px; margin-top: 48px;">
+                <h4 class="text-light" style="font-size: 0.9rem; text-transform: uppercase; margin-bottom: 24px;">
+                    Products</h4>
+                <div class="grid" style="gap: 16px;">
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">📊</div>
+                        <div>
+                            <div style="font-weight: 700;">Analytics</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Track real-time data</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🛡️</div>
+                        <div>
+                            <div style="font-weight: 700;">Security</div>
+                            <div class="text-light" style="font-size: 0.85rem;">SOC2 Compliant</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🤖</div>
+                        <div>
+                            <div style="font-weight: 700;">Automation</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Workflows & AI</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer / Auth in Menu -->
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="auth.html" class="btn btn-primary" style="width: 100%;">Get Started Free</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="section-lg text-center">
+        <div class="container fade-in-up">
+            <h1 class="text-gradient">Simple pricing, no surprises</h1>
+            <p class="text-light" style="font-size: 1.25rem; max-width: 600px; margin: 0 auto 48px auto;">
+                Start building for free, then add a plan as you grow.
+            </p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container grid-3 fade-in-up">
+            <!-- Free -->
+            <div class="card">
+                <h3>Starter</h3>
+                <div style="font-size: 3rem; font-weight: 700; color: white;">$0</div>
+                <p class="text-light">Forever free for individuals</p>
+                <a href="#" class="btn btn-secondary" style="width: 100%; margin: 24px 0;">Get Started</a>
+                <div class="text-light" style="display: flex; flex-direction: column; gap: 12px;">
+                    <div>✓ 1 User</div>
+                    <div>✓ 5 Projects</div>
+                    <div>✓ Community Support</div>
+                </div>
+            </div>
+
+            <!-- Pro -->
+            <div class="card"
+                style="border: 1px solid var(--color-primary); background: linear-gradient(180deg, rgba(56,189,248,0.1), rgba(15,23,42,0.8));">
+                <div style="color: var(--color-primary); font-weight: 700; font-size: 0.9rem; margin-bottom: 8px;">MOST
+                    POPULAR</div>
+                <h3>Pro</h3>
+                <div style="font-size: 3rem; font-weight: 700; color: white;">$49</div>
+                <p class="text-light">For growing teams</p>
+                <a href="#" class="btn btn-primary" style="width: 100%; margin: 24px 0;">Start Free Trial</a>
+                <div class="text-light" style="display: flex; flex-direction: column; gap: 12px;">
+                    <div>✓ Up to 10 Users</div>
+                    <div>✓ Unlimited Projects</div>
+                    <div>✓ Advanced Analytics</div>
+                    <div>✓ Priority Support</div>
+                </div>
+            </div>
+
+            <!-- Enterprise -->
+            <div class="card">
+                <h3>Enterprise</h3>
+                <div style="font-size: 3rem; font-weight: 700; color: white;">Custom</div>
+                <p class="text-light">For large organizations</p>
+                <a href="#" class="btn btn-secondary" style="width: 100%; margin: 24px 0;">Contact Sales</a>
+                <div class="text-light" style="display: flex; flex-direction: column; gap: 12px;">
+                    <div>✓ Unlimited Users</div>
+                    <div>✓ SSO & SAML</div>
+                    <div>✓ Dedicated Account Manager</div>
+                    <div>✓ 99.99% SLA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

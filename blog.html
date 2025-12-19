@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - SaaSify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="navbar__brand">SaaSify</a> <button class="navbar__toggle" aria-label="Toggle menu"></button>
+            <div class="navbar__menu hidden-mobile">
+                <a href="features.html" class="navbar__link">Features</a>
+                <a href="pricing.html" class="navbar__link">Pricing</a>
+                <a href="#" class="navbar__link">Resources</a>
+                <a href="about.html" class="navbar__link">About</a>
+            </div>
+            <div class="navbar__actions flex items-center gap-4">
+                <a href="#" class="btn btn-text">Log In</a>
+                <a href="#" class="btn btn-primary">Start Free Trial</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="section section--lg bg-surface">
+        <div class="container">
+            <h1>Resources & Blog</h1>
+            <p style="font-size: 1.25rem; color: var(--color-text-light);">Latest news, tips, and insights.</p>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container grid grid-cols-3 gap-4">
+            <!-- Article 1 -->
+            <article style="border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden;">
+                <div style="height: 200px; background: #eee;"></div>
+                <div style="padding: 24px;">
+                    <div
+                        style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); margin-bottom: 8px;">
+                        Product</div>
+                    <h3 style="margin-bottom: 8px;">Introducing Automated Workflows</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem;">Save time by automating repetitive
+                        tasks with our new workflow builder.</p>
+                    <a href="#"
+                        style="display: block; margin-top: 16px; font-weight: 600; color: var(--color-primary);">Read
+                        more &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Article 2 -->
+            <article style="border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden;">
+                <div style="height: 200px; background: #eee;"></div>
+                <div style="padding: 24px;">
+                    <div
+                        style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); margin-bottom: 8px;">
+                        Engineering</div>
+                    <h3 style="margin-bottom: 8px;">How we scaled to 1M users</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem;">A deep dive into our infrastructure
+                        and the challenges we faced.</p>
+                    <a href="#"
+                        style="display: block; margin-top: 16px; font-weight: 600; color: var(--color-primary);">Read
+                        more &rarr;</a>
+                </div>
+            </article>
+
+            <!-- Article 3 -->
+            <article style="border: 1px solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden;">
+                <div style="height: 200px; background: #eee;"></div>
+                <div style="padding: 24px;">
+                    <div
+                        style="font-size: 0.8rem; text-transform: uppercase; color: var(--color-primary); margin-bottom: 8px;">
+                        Company</div>
+                    <h3 style="margin-bottom: 8px;">Series B Funding Announcement</h3>
+                    <p style="color: var(--color-text-light); font-size: 0.95rem;">We're excited to announce our latest
+                        round of funding led by Sequoia.</p>
+                    <a href="#"
+                        style="display: block; margin-top: 16px; font-weight: 600; color: var(--color-primary);">Read
+                        more &rarr;</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <footer class="section bg-surface" style="border-top: 1px solid var(--color-border); margin-top: auto;">
+        <div class="container">
+            <p>&copy; 2024 SaaSify Inc.</p>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

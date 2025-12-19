@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In | SaaSify</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .auth-container {
+            display: flex;
+            height: 100vh;
+        }
+
+        .auth-visual {
+            flex: 1;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(2, 6, 23, 1) 100%), url('https://placehold.co/1200x1200/0f172a/1e293b?text=Visual');
+            background-size: cover;
+            position: relative;
+            display: flex;
+            align-items: flex-end;
+            padding: 64px;
+        }
+
+        .auth-form-container {
+            flex: 0 0 500px;
+            background: var(--color-bg);
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-left: 1px solid var(--color-border);
+        }
+
+        .auth-input {
+            width: 100%;
+            padding: 16px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-border);
+            background: rgba(255, 255, 255, 0.03);
+            color: white;
+            margin-bottom: 24px;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        .auth-input:focus {
+            outline: none;
+            border-color: var(--color-primary);
+            box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.1);
+        }
+
+        .auth-visual-content h2 {
+            font-size: 3rem;
+            color: white;
+            margin-bottom: 24px;
+        }
+
+        @media (max-width: 900px) {
+            .auth-visual {
+                display: none;
+            }
+
+            .auth-form-container {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="auth-container">
+        <!-- Left: Visual -->
+        <div class="auth-visual">
+            <div class="auth-visual-content fade-in-up visible">
+                <h2>Welcome back to the future.</h2>
+                <p style="font-size: 1.25rem; color: rgba(255,255,255,0.7);">Join 25,000+ teams automating their growth.
+                </p>
+            </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="auth-form-container">
+            <a href="index.html" style="margin-bottom: 48px; display: inline-block;">
+                <span class="text-gradient" style="font-size: 1.5rem; font-weight: 800;">SaaSify</span>
+            </a>
+
+            <div style="margin-bottom: 32px;">
+                <h1 style="font-size: 2rem;">Sign In</h1>
+                <p class="text-light">Don't have an account? <a href="#" style="color: var(--color-primary);">Sign up
+                        free</a></p>
+            </div>
+
+            <form>
+                <label
+                    style="display: block; margin-bottom: 8px; color: var(--color-text-main); font-weight: 500;">Email
+                    Address</label>
+                <input type="email" class="auth-input" placeholder="name@company.com">
+
+                <div class="flex justify-between" style="margin-bottom: 8px;">
+                    <label style="color: var(--color-text-main); font-weight: 500;">Password</label>
+                    <a href="#" style="font-size: 0.9rem; color: var(--color-text-light);">Forgot?</a>
+                </div>
+                <input type="password" class="auth-input" placeholder="••••••••">
+
+                <button type="button" class="btn btn-primary" style="width: 100%; margin-bottom: 24px;">Sign In</button>
+
+                <button type="button" class="btn btn-secondary" style="width: 100%; display: flex; gap: 12px;">
+                    <span style="font-weight: 700;">G</span> Continue with Google
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaSify - The Modern Standard</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="no-gsap"> <!-- Default class, removed by JS if GSAP loads -->
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container flex items-center justify-between">
+            <a href="index.html" class="navbar__brand">
+                <span class="text-gradient">SaaSify</span>
+            </a>
+
+            <!-- Buttons (Visible) -->
+            <div class="navbar__actions flex items-center gap-4">
+                <a href="auth.html" class="navbar__link">Sign In</a>
+                <a href="auth.html" class="btn btn-primary">Get Started</a>
+            </div>
+
+            <!-- Hamburger Button (Fixed) -->
+            <button class="hamburger" aria-label="Toggle menu"
+                onclick="document.querySelector('.mega-menu').classList.toggle('active'); this.classList.toggle('active');">
+                <div class="hamburger-box">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </button>
+        </div>
+    </nav>
+
+    <!-- MEGA MOBILE MENU OVERLAY -->
+    <div class="mega-menu">
+        <div class="container">
+            <!-- Main Nav -->
+            <nav style="margin-bottom: 48px;">
+                <a href="index.html" class="mega-nav-link">Home <span
+                        style="font-size: 1rem; color: var(--color-primary); vertical-align: middle;">Define</span></a>
+                <a href="features.html" class="mega-nav-link">Features</a>
+                <a href="pricing.html" class="mega-nav-link">Pricing</a>
+                <a href="about.html" class="mega-nav-link">Company</a>
+            </nav>
+
+            <!-- Rich Features Grid -->
+            <div style="margin-bottom: 48px;">
+                <h4 class="text-light" style="font-size: 0.9rem; text-transform: uppercase; margin-bottom: 24px;">
+                    Products</h4>
+                <div class="grid" style="gap: 16px;">
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">📊</div>
+                        <div>
+                            <div style="font-weight: 700;">Analytics</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Track real-time data</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🛡️</div>
+                        <div>
+                            <div style="font-weight: 700;">Security</div>
+                            <div class="text-light" style="font-size: 0.85rem;">SOC2 Compliant</div>
+                        </div>
+                    </a>
+                    <a href="#" class="mega-item">
+                        <div class="mega-icon">🤖</div>
+                        <div>
+                            <div style="font-weight: 700;">Automation</div>
+                            <div class="text-light" style="font-size: 0.85rem;">Workflows & AI</div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Footer / Auth in Menu -->
+            <div style="display: flex; flex-direction: column; gap: 16px;">
+                <a href="auth.html" class="btn btn-primary" style="width: 100%;">Get Started Free</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="section-lg text-center" style="position: relative; overflow: hidden;">
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="badge"
+                style="display: inline-block; padding: 8px 16px; background: rgba(56, 189, 248, 0.1); border-radius: 100px; color: var(--color-primary); margin-bottom: 24px; font-weight: 600; border: 1px solid rgba(56, 189, 248, 0.2);">
+                ✨ New: AI-Powered Workflows
+            </div>
+
+            <h1 class="text-gradient">
+                A unified operating system
+            </h1>
+            <p class="fade-in-up"
+                style="font-size: 1.25rem; color: var(--color-text-light); max-width: 600px; margin: 24px auto;">
+                Designed for speed, built for scale. Every tool you need in one place.
+            </p>
+
+            <div class="flex justify-center gap-4" style="margin-top: 40px; margin-bottom: 64px;">
+                <a href="auth.html" class="btn btn-primary">Start Building</a>
+                <a href="features.html" class="btn btn-secondary">View Demo</a>
+            </div>
+
+            <!-- HERO IMAGE -->
+            <div class="fade-in-up"
+                style="position: relative; margin-top: 40px; border-radius: 20px; border: 1px solid rgba(255,255,255,0.1); overflow: hidden; box-shadow: 0 20px 50px rgba(0,0,0,0.5);">
+                <img src="assets/dashboard.png" alt="SaaS Dashboard Interface"
+                    style="width: 100%; height: auto; display: block;">
+                <!-- Gloss overlay -->
+                <div
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, transparent 40%); pointer-events: none;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Glow effects -->
+        <div
+            style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 800px; height: 800px; background: radial-gradient(circle, rgba(56, 189, 248, 0.15) 0%, transparent 70%); pointer-events: none;">
+        </div>
+    </header>
+
+    <!-- SECTION DIVIDER -->
+    <div
+        style="height: 1px; background: linear-gradient(90deg, transparent, var(--color-border), transparent); margin: 0 auto; max-width: var(--container-width);">
+    </div>
+
+    <!-- FEATURES BENTO GRID -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 64px;">Everything you need to scale</h2>
+            <div class="grid-bento">
+                <div class="card col-span-2">
+                    <h3>Analytics 2.0</h3>
+                    <p class="text-light" style="margin-bottom: 16px;">
+                        Gain deep insights into your user behavior with our advanced analytics engine. Track retention,
+                        conversion rates, and engagement in real-time.
+                    </p>
+                    <ul class="text-light" style="list-style: none; padding: 0;">
+                        <li style="margin-bottom: 8px;">✓ Real-time user session recording</li>
+                        <li style="margin-bottom: 8px;">✓ Advanced cohort analysis tools</li>
+                        <li>✓ Exportable reports in CSV/PDF</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Secure by Design</h3>
+                    <p class="text-light" style="margin-bottom: 16px;">
+                        Enterprise-grade security features built-in from day one.
+                    </p>
+                    <p class="text-light" style="font-size: 0.9rem;">
+                        We are SOC2 Type II compliant and provide end-to-end encryption for all data at rest and in
+                        transit.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Global Infrastructure</h3>
+                    <p class="text-light" style="margin-bottom: 16px;">
+                        Deploy your application to the edge in seconds.
+                    </p>
+                    <p class="text-light" style="font-size: 0.9rem;">
+                        Our global CDN spans 35+ regions, ensuring <50ms latency for 90% of the world's population. </p>
+                </div>
+                <div class="card col-span-2">
+                    <h3>Automation Workflows</h3>
+                    <p class="text-light">
+                        Connect your favorite tools and automate repetitive tasks with our visual workflow builder.
+                        supporting over 500+ integrations including Slack, Salesforce, and HubSpot.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section">
+        <div class="container" style="max-width: 800px;">
+            <h2 class="text-center" style="margin-bottom: 48px;">Common Questions</h2>
+
+            <details class="card" style="margin-bottom: 16px; cursor: pointer;">
+                <summary
+                    style="font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                    How does the pricing work?
+                    <span style="color: var(--color-primary);">+</span>
+                </summary>
+                <p class="text-light" style="margin-top: 16px;">We offer tiered pricing starting at $0 for individuals.
+                    Scale as you grow.</p>
+            </details>
+
+            <details class="card" style="margin-bottom: 16px; cursor: pointer;">
+                <summary
+                    style="font-weight: 600; list-style: none; display: flex; justify-content: space-between; align-items: center;">
+                    Can I export my data?
+                    <span style="color: var(--color-primary);">+</span>
+                </summary>
+                <p class="text-light" style="margin-top: 16px;">Yes, full export capabilities are available on all
+                    plans.</p>
+            </details>
+        </div>
+    </section>
+
+    <!-- WORKFLOW SECTION (Alternating Steps) -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 80px;">How it works</h2>
+
+            <!-- Step 1 -->
+            <div class="grid-2 items-center gap-6" style="margin-bottom: 96px;">
+                <div class="fade-in-up">
+                    <div style="font-size: 4rem; font-weight: 800; color: rgba(255,255,255,0.05); line-height: 1;">01
+                    </div>
+                    <h3 style="margin-bottom: 16px;">Connect your data</h3>
+                    <p class="text-light">Integration is as simple as copying an API key. We support Postgres, Mongo,
+                        Airtable, and 50+ other data sources out of the box.</p>
+                    <ul class="text-light" style="margin-top: 24px;">
+                        <li>• One-click connections</li>
+                        <li>• Schema auto-detection</li>
+                        <li>• Real-time sync</li>
+                    </ul>
+                </div>
+                <div class="glass-panel"
+                    style="height: 300px; display: flex; align-items: center; justify-content: center; position: relative;">
+                    <div style="font-size: 5rem;">🔌</div>
+                    <!-- Decorative Line -->
+                    <div
+                        style="position: absolute; bottom: 0; left: 0; width: 100%; height: 2px; background: linear-gradient(90deg, var(--color-primary), transparent);">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="grid-2 items-center gap-6" style="direction: rtl; margin-bottom: 96px;">
+                <!-- RTL for visual switch -->
+                <div class="fade-in-up" style="direction: ltr;">
+                    <div style="font-size: 4rem; font-weight: 800; color: rgba(255,255,255,0.05); line-height: 1;">02
+                    </div>
+                    <h3 style="margin-bottom: 16px;">Build your logic</h3>
+                    <p class="text-light">Use our visual builder to create complex workflows. Drag, drop, and connect
+                        nodes to filter, transform, and action your data.</p>
+                </div>
+                <div class="glass-panel"
+                    style="height: 300px; display: flex; align-items: center; justify-content: center; position: relative; border-color: rgba(168,85,247,0.3);">
+                    <div style="font-size: 5rem;">⚡</div>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="grid-2 items-center gap-6">
+                <div class="fade-in-up">
+                    <div style="font-size: 4rem; font-weight: 800; color: rgba(255,255,255,0.05); line-height: 1;">03
+                    </div>
+                    <h3 style="margin-bottom: 16px;">Deploy globally</h3>
+                    <p class="text-light">Push to production with a single click. Our edge network handles the scaling,
+                        load balancing, and security for you.</p>
+                </div>
+                <div class="glass-panel"
+                    style="height: 300px; display: flex; align-items: center; justify-content: center; position: relative; border-color: rgba(74,222,128,0.3);">
+                    <div style="font-size: 5rem;">🚀</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section" style="background: rgba(255,255,255,0.02);">
+        <div class="container">
+            <h2 class="text-center" style="margin-bottom: 64px;">Loved by developers</h2>
+            <div class="grid-3">
+                <div class="card glass-panel">
+                    <div style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 16px;">★★★★★</div>
+                    <p class="text-light" style="font-style: italic; margin-bottom: 24px;">"SaaSify completely changed
+                        how we ship software. We moved from monthly releases to daily updates."</p>
+                    <div class="flex items-center gap-4">
+                        <div style="width: 48px; height: 48px; background: #334155; border-radius: 50%;"></div>
+                        <div>
+                            <div style="font-weight: 700;">Sarah Jenkins</div>
+                            <div class="text-xs text-light">CTO @ TechFlow</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass-panel">
+                    <div style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 16px;">★★★★★</div>
+                    <p class="text-light" style="font-style: italic; margin-bottom: 24px;">"The analytics features alone
+                        are worth the price. I've never seen such granular data retrieval."</p>
+                    <div class="flex items-center gap-4">
+                        <div style="width: 48px; height: 48px; background: #334155; border-radius: 50%;"></div>
+                        <div>
+                            <div style="font-weight: 700;">Mike Ross</div>
+                            <div class="text-xs text-light">VP Eng @ DataCorp</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card glass-panel">
+                    <div style="color: var(--color-primary); font-size: 1.5rem; margin-bottom: 16px;">★★★★★</div>
+                    <p class="text-light" style="font-style: italic; margin-bottom: 24px;">"Security was our biggest
+                        concern, but their SOC2 compliance made due diligence a breeze."</p>
+                    <div class="flex items-center gap-4">
+                        <div style="width: 48px; height: 48px; background: #334155; border-radius: 50%;"></div>
+                        <div>
+                            <div style="font-weight: 700;">Elena Rodriguez</div>
+                            <div class="text-xs text-light">Lead Dev @ FinSecure</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section" style="border-top: 1px solid var(--color-border); margin-top: 80px;">
+        <div class="container text-center">
+            <p class="text-light">&copy; 2024 SaaSify Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="https://unpkg.com/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://unpkg.com/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
